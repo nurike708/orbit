@@ -1,0 +1,160 @@
+{
+  "Orbit": {
+    "Background": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.050980392156862744,
+          0.058823529411764705,
+          0.0784313725490196
+        ],
+        "alpha": 1,
+        "hex": "#0D0F14"
+      }
+    },
+    "Surface": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.08235294117647059,
+          0.09411764705882353,
+          0.12549019607843137
+        ],
+        "alpha": 1,
+        "hex": "#151820"
+      }
+    },
+    "Elevated": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.10980392156862745,
+          0.12549019607843137,
+          0.16470588235294117
+        ],
+        "alpha": 1,
+        "hex": "#1C202A"
+      }
+    },
+    "Border": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1568627450980392,
+          0.17647058823529413,
+          0.2196078431372549
+        ],
+        "alpha": 1,
+        "hex": "#282D38"
+      }
+    },
+    "Text": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9450980392156862,
+          0.9529411764705882,
+          0.9725490196078431
+        ],
+        "alpha": 1,
+        "hex": "#F1F3F8"
+      }
+    },
+    "Secondary": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5843137254901961,
+          0.6196078431372549,
+          0.6941176470588235
+        ],
+        "alpha": 1,
+        "hex": "#959EB1"
+      }
+    },
+    "Accent": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4588235294117647,
+          0.3568627450980392,
+          0.9607843137254902
+        ],
+        "alpha": 1,
+        "hex": "#755BF5"
+      }
+    },
+    "Link": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6274509803921569,
+          0.5411764705882353,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#A08AFF"
+      }
+    },
+    "Progress": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5803921568627451,
+          0.45098039215686275,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#9473FF"
+      }
+    },
+    "Review": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          0.7137254901960784,
+          0.3215686274509804
+        ],
+        "alpha": 1,
+        "hex": "#FFB652"
+      }
+    },
+    "Completed": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.21568627450980393,
+          0.8392156862745098,
+          0.6274509803921569
+        ],
+        "alpha": 1,
+        "hex": "#37D6A0"
+      }
+    },
+    "Overdue": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          0.47058823529411764,
+          0.4823529411764706
+        ],
+        "alpha": 1,
+        "hex": "#FF787B"
+      }
+    }
+  }
+}

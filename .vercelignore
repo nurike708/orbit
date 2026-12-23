@@ -1,0 +1,17 @@
+.git
+.github
+.vercel
+.next
+*.zip
+.env*
+**/*.md
+test-results
+playwright-report
+node_modules
+design
+tests
+e2e
+supabase
+scripts
+*.tsbuildinfo
+playwright.config.ts
